@@ -1,4 +1,4 @@
-﻿/* Cuberto-inspired Design */
+/* Apple Gradient Text + Sp5der Logo with Stars */
 * {
   margin: 0;
   padding: 0;
@@ -92,14 +92,36 @@ body {
   position: relative;
 }
 
+/* Apple-Style Gradient Text Effect */
 .hero-title {
   font-size: clamp(48px, 8vw, 120px);
   font-weight: 700;
   line-height: 1.1;
   letter-spacing: -3px;
   margin-bottom: 30px;
-  color: #000;
   animation: fadeInUp 1s ease-out;
+}
+
+.gradient-text {
+  background: linear-gradient(
+    45deg,
+    #007AFF 0%,
+    #5856D6 25%,
+    #FF2D92 50%,
+    #FF9500 75%,
+    #007AFF 100%
+  );
+  background-size: 300% 300%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientFlow 4s ease-in-out infinite;
+}
+
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
 }
 
 .hero-description {
@@ -153,8 +175,8 @@ body {
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
 }
 
-/* Floating Mockups */
-.mockups {
+/* Floating 3D Objects */
+.floating-objects {
   position: absolute;
   top: 0;
   left: 0;
@@ -164,54 +186,198 @@ body {
   z-index: 1;
 }
 
-.mockup {
+.floating-object {
   position: absolute;
-  border-radius: 20px;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
-  animation: float 6s ease-in-out infinite;
+  animation: float3D 8s ease-in-out infinite;
 }
 
-.mockup.laptop {
-  width: 300px;
-  height: 200px;
-  background: linear-gradient(135deg, #2c3e50, #34495e);
-  top: 20%;
-  right: 10%;
+/* AirPods 3D Object */
+.airpods {
+  top: 25%;
+  right: 15%;
   animation-delay: 0s;
 }
 
-.mockup.phone {
+.airpod-case {
   width: 80px;
-  height: 160px;
+  height: 120px;
   background: linear-gradient(135deg, #1a1a1a, #333);
-  top: 40%;
-  left: 15%;
-  animation-delay: 2s;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  position: relative;
+  animation: rotate3D 10s linear infinite;
 }
 
-.mockup.tablet {
-  width: 200px;
-  height: 140px;
-  background: linear-gradient(135deg, #34495e, #2c3e50);
-  bottom: 20%;
-  right: 20%;
-  animation-delay: 4s;
-}
-
-.mockup .screen {
+.airpod-case::before {
+  content: "";
   position: absolute;
-  top: 10px;
-  left: 10px;
-  right: 10px;
-  bottom: 10px;
-  background: linear-gradient(135deg, #667eea, #764ba2);
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 60px;
+  background: linear-gradient(135deg, #007AFF, #5856D6);
   border-radius: 10px;
   opacity: 0.8;
 }
 
-@keyframes float {
+.airpod-left, .airpod-right {
+  position: absolute;
+  width: 20px;
+  height: 30px;
+  background: linear-gradient(135deg, #007AFF, #5856D6);
+  border-radius: 15px;
+  top: -15px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.airpod-left {
+  left: -10px;
+  animation: floatAirpod 3s ease-in-out infinite;
+}
+
+.airpod-right {
+  right: -10px;
+  animation: floatAirpod 3s ease-in-out infinite 1.5s;
+}
+
+/* Sp5der Logo with Sparkling Stars */
+.sp5der-container {
+  top: 40%;
+  left: 10%;
+  animation-delay: 2s;
+}
+
+.sp5der-logo {
+  font-size: 48px;
+  font-weight: 900;
+  color: #FFD700;
+  text-shadow: 
+    0 0 10px #FFD700,
+    0 0 20px #FFD700,
+    0 0 30px #FFD700,
+    2px 2px 0px #000,
+    4px 4px 0px #000,
+    6px 6px 0px #000;
+  letter-spacing: 4px;
+  animation: rotate3D 12s linear infinite;
+  position: relative;
+  z-index: 2;
+}
+
+/* Sparkling Stars */
+.star {
+  position: absolute;
+  font-size: 24px;
+  animation: sparkle 2s ease-in-out infinite;
+  filter: drop-shadow(0 0 10px #FFD700);
+  z-index: 1;
+}
+
+.star-1 {
+  top: -30px;
+  left: 50%;
+  animation-delay: 0s;
+}
+
+.star-2 {
+  top: 20%;
+  right: -30px;
+  animation-delay: 0.4s;
+}
+
+.star-3 {
+  bottom: 20%;
+  left: -30px;
+  animation-delay: 0.8s;
+}
+
+.star-4 {
+  bottom: -30px;
+  right: 30%;
+  animation-delay: 1.2s;
+}
+
+.star-5 {
+  top: 50%;
+  left: -40px;
+  animation-delay: 1.6s;
+}
+
+.star-6 {
+  top: 10%;
+  left: 20%;
+  animation-delay: 2s;
+}
+
+/* Abstract Shapes */
+.abstract-shape {
+  border-radius: 50%;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.shape-1 {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #FF2D92, #FF9500);
+  top: 60%;
+  right: 25%;
+  animation-delay: 1s;
+}
+
+.shape-2 {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #007AFF, #5856D6);
+  top: 15%;
+  left: 25%;
+  animation-delay: 3s;
+}
+
+.shape-3 {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #FF9500, #FF2D92);
+  bottom: 30%;
+  left: 60%;
+  animation-delay: 5s;
+}
+
+/* 3D Animations */
+@keyframes float3D {
+  0%, 100% { 
+    transform: translateY(0px) rotateX(0deg) rotateY(0deg); 
+  }
+  25% { 
+    transform: translateY(-15px) rotateX(5deg) rotateY(5deg); 
+  }
+  50% { 
+    transform: translateY(-25px) rotateX(0deg) rotateY(10deg); 
+  }
+  75% { 
+    transform: translateY(-15px) rotateX(-5deg) rotateY(5deg); 
+  }
+}
+
+@keyframes rotate3D {
+  0% { transform: rotateY(0deg); }
+  100% { transform: rotateY(360deg); }
+}
+
+@keyframes floatAirpod {
   0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-20px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes sparkle {
+  0%, 100% { 
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+  }
+  50% { 
+    transform: scale(1.3) rotate(180deg);
+    opacity: 0.8;
+  }
 }
 
 /* Projects Section */
@@ -439,22 +605,25 @@ body {
     gap: 20px;
   }
   
-  .mockup.laptop {
-    width: 200px;
-    height: 130px;
+  .airpods {
     right: 5%;
   }
   
-  .mockup.phone {
-    width: 60px;
-    height: 120px;
-    left: 10%;
+  .sp5der-container {
+    left: 5%;
   }
   
-  .mockup.tablet {
-    width: 150px;
-    height: 100px;
-    right: 10%;
+  .airpod-case {
+    width: 60px;
+    height: 90px;
+  }
+  
+  .sp5der-logo {
+    font-size: 36px;
+  }
+  
+  .star {
+    font-size: 20px;
   }
 }
 
@@ -479,4 +648,114 @@ html {
 
 ::-webkit-scrollbar-thumb:hover {
   background: #333;
+}
+
+
+/* Updated Sp5der Logo - Static, Full Yellow, Curved */
+.sp5der-logo {
+  font-size: 48px;
+  font-weight: 900;
+  color: #FFD700;
+  background: #FFD700;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 
+    0 0 10px #FFD700,
+    0 0 20px #FFD700,
+    0 0 30px #FFD700,
+    2px 2px 0px #000,
+    4px 4px 0px #000,
+    6px 6px 0px #000;
+  letter-spacing: 4px;
+  position: relative;
+  z-index: 2;
+  transform: perspective(100px) rotateX(10deg);
+  filter: drop-shadow(0 0 20px #FFD700);
+}
+
+/* Yellow Stars and Dots */
+.star {
+  position: absolute;
+  font-size: 20px;
+  animation: sparkle 2s ease-in-out infinite;
+  filter: drop-shadow(0 0 10px #FFD700);
+  z-index: 1;
+}
+
+.star-1 {
+  top: -25px;
+  left: 50%;
+  animation-delay: 0s;
+}
+
+.star-2 {
+  top: 15%;
+  right: -25px;
+  animation-delay: 0.4s;
+}
+
+.star-3 {
+  bottom: 15%;
+  left: -25px;
+  animation-delay: 0.8s;
+}
+
+.star-4 {
+  bottom: -25px;
+  right: 30%;
+  animation-delay: 1.2s;
+}
+
+.star-5 {
+  top: 50%;
+  left: -35px;
+  animation-delay: 1.6s;
+}
+
+.star-6 {
+  top: 10%;
+  left: 20%;
+  animation-delay: 2s;
+}
+
+/* Yellow Dots */
+.dot {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: #FFD700;
+  border-radius: 50%;
+  animation: pulse 2s ease-in-out infinite;
+  filter: drop-shadow(0 0 8px #FFD700);
+  z-index: 1;
+}
+
+.dot-1 {
+  top: 30%;
+  right: -20px;
+  animation-delay: 0.5s;
+}
+
+.dot-2 {
+  bottom: 30%;
+  left: -20px;
+  animation-delay: 1s;
+}
+
+.dot-3 {
+  top: 60%;
+  right: -15px;
+  animation-delay: 1.5s;
+}
+
+@keyframes pulse {
+  0%, 100% { 
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% { 
+    transform: scale(1.2);
+    opacity: 0.8;
+  }
 }
