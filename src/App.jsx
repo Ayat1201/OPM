@@ -3,7 +3,7 @@
 function App() {
   return (
     <div className="app">
-      <h1>PuristIsIsAlive</h1>
+      <h1>OPM</h1>
     </div>
   )
 }
