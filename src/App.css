@@ -759,3 +759,28 @@ html {
     opacity: 0.8;
   }
 }
+
+
+/* Fixed Sp5der Logo - No Rotation, Full Yellow */
+.sp5der-logo {
+  font-size: 48px;
+  font-weight: 900;
+  color: #FFD700 !important;
+  background: #FFD700 !important;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 
+    0 0 10px #FFD700,
+    0 0 20px #FFD700,
+    0 0 30px #FFD700,
+    2px 2px 0px #000,
+    4px 4px 0px #000,
+    6px 6px 0px #000;
+  letter-spacing: 4px;
+  position: relative;
+  z-index: 2;
+  transform: perspective(100px) rotateX(10deg);
+  filter: drop-shadow(0 0 20px #FFD700);
+  /* NO ROTATION ANIMATION */
+}
