@@ -30,27 +30,8 @@ function App() {
           </div>
         </div>
         
-        {/* Floating 3D Objects */}
+        {/* Only Abstract Shapes */}
         <div className="floating-objects">
-          {/* AirPods */}
-          <div className="floating-object airpods">
-            <div className="airpod-case"></div>
-            <div className="airpod-left"></div>
-            <div className="airpod-right"></div>
-          </div>
-          
-          {/* Sp5der Logo with Stars */}
-          <div className="floating-object sp5der-container">
-            <div className="sp5der-logo">sp5der</div>
-            <div className="star star-1"></div>
-            <div className="star star-2"></div>
-            <div className="star star-3"></div>
-            <div className="star star-4"></div>
-            <div className="star star-5"></div>
-            <div className="star star-6"></div>
-          </div>
-          
-          {/* Abstract Shapes */}
           <div className="floating-object abstract-shape shape-1"></div>
           <div className="floating-object abstract-shape shape-2"></div>
           <div className="floating-object abstract-shape shape-3"></div>
@@ -122,18 +103,3 @@ function App() {
 }
 
 export default App
-
-
-          {/* Sp5der Logo with Stars and Dots */}
-          <div className="floating-object sp5der-container">
-            <div className="sp5der-logo">sp5der</div>
-            <div className="star star-1"></div>
-            <div className="star star-2"></div>
-            <div className="star star-3"></div>
-            <div className="star star-4"></div>
-            <div className="star star-5"></div>
-            <div className="star star-6"></div>
-            <div className="dot dot-1"></div>
-            <div className="dot dot-2"></div>
-            <div className="dot dot-3"></div>
-          </div>
